@@ -1,0 +1,284 @@
+// =============================================
+// Cards — Shared card styles
+// =============================================
+
+// Base card
+.card {
+  background-color: $color-bg-white;
+  border-radius: $border-radius-md;
+  padding: $space-xl;
+  box-shadow: $shadow-md;
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  transition: transform $transition-normal, box-shadow $transition-normal;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-lg;
+  }
+
+  &__icon {
+    width: 56px;
+    height: 56px;
+    border-radius: $border-radius-md;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    flex-shrink: 0;
+  }
+
+  &__title {
+    font-size: $font-size-md;
+    font-weight: $font-weight-bold;
+  }
+
+  &__description {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    line-height: 1.6;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+
+    &-item {
+      display: flex;
+      align-items: flex-start;
+      gap: $space-sm;
+      font-size: $font-size-sm;
+      line-height: 1.5;
+
+      &::before {
+        content: "•";
+        flex-shrink: 0;
+        font-weight: $font-weight-bold;
+        margin-top: 1px;
+      }
+    }
+  }
+}
+
+// Routine exams section cards
+.routine-card {
+  @extend .card;
+  flex: 1;
+  min-width: 260px;
+  max-width: 380px;
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+    min-width: unset;
+  }
+
+  &--family {
+    border-top: 4px solid $color-green;
+
+    .card__icon {
+      background-color: $color-bg-green;
+    }
+
+    .card__title {
+      color: $color-green;
+    }
+
+    .card__list-item::before {
+      color: $color-green;
+    }
+  }
+
+  &--quality {
+    border-top: 4px solid $color-pink;
+
+    .card__icon {
+      background-color: $color-bg-pink;
+    }
+
+    .card__title {
+      color: $color-pink;
+    }
+
+    .card__list-item::before {
+      color: $color-pink;
+    }
+  }
+
+  &--prevention {
+    border-top: 4px solid $color-blue;
+
+    .card__icon {
+      background-color: $color-bg-blue;
+    }
+
+    .card__title {
+      color: $color-blue;
+    }
+
+    .card__list-item::before {
+      color: $color-blue;
+    }
+  }
+}
+
+// Age-group cards for prevention sections
+.age-card {
+  background-color: $color-bg-white;
+  border-radius: $border-radius-md;
+  padding: $space-lg;
+  box-shadow: $shadow-sm;
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  flex: 1;
+  min-width: 220px;
+  transition: transform $transition-normal, box-shadow $transition-normal;
+
+  @media (max-width: 1024px) {
+    min-width: 200px;
+  }
+
+  @media (max-width: 768px) {
+    min-width: calc(50% - #{$space-md});
+  }
+
+  @media (max-width: 480px) {
+    min-width: 100%;
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-md;
+  }
+
+  &__age-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-sm;
+    padding: $space-xs $space-md;
+    border-radius: $border-radius-full;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+  }
+
+  &__icon {
+    font-size: 2rem;
+  }
+
+  &__title {
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    line-height: 1.4;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+
+    &-item {
+      display: flex;
+      align-items: flex-start;
+      gap: $space-sm;
+      font-size: $font-size-xs;
+      color: $color-text-muted;
+      line-height: 1.5;
+
+      &::before {
+        content: "✓";
+        font-weight: $font-weight-bold;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+    }
+  }
+
+  // Pink variant
+  &--pink {
+    border-left: 4px solid $color-pink;
+
+    .age-card__age-badge {
+      background-color: $color-bg-pink;
+      color: $color-text-pink;
+    }
+
+    .age-card__list-item::before {
+      color: $color-pink;
+    }
+
+    .age-card__title {
+      color: $color-text-pink;
+    }
+  }
+
+  // Blue variant
+  &--blue {
+    border-left: 4px solid $color-blue;
+
+    .age-card__age-badge {
+      background-color: $color-bg-blue;
+      color: $color-text-blue;
+    }
+
+    .age-card__list-item::before {
+      color: $color-blue;
+    }
+
+    .age-card__title {
+      color: $color-text-blue;
+    }
+  }
+}
+
+// Alert cards
+.alert-card {
+  background-color: $color-bg-white;
+  border-radius: $border-radius-md;
+  padding: $space-lg;
+  box-shadow: $shadow-sm;
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
+  flex: 1;
+  min-width: 220px;
+  border-top: 4px solid $color-green;
+  transition: transform $transition-normal, box-shadow $transition-normal;
+
+  @media (max-width: 768px) {
+    min-width: calc(50% - #{$space-md});
+  }
+
+  @media (max-width: 480px) {
+    min-width: 100%;
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-md;
+  }
+
+  &__icon {
+    width: 48px;
+    height: 48px;
+    background-color: $color-bg-green;
+    border-radius: $border-radius-md;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+  }
+
+  &__title {
+    font-size: $font-size-base;
+    font-weight: $font-weight-bold;
+    color: $color-text-green;
+  }
+
+  &__text {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    line-height: 1.6;
+  }
+}

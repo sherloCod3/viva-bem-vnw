@@ -1,0 +1,103 @@
+// =============================================
+// Header
+// =============================================
+
+.header {
+  background-color: $color-bg-white;
+  box-shadow: $shadow-sm;
+  height: $header-height;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  // Logo
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    text-decoration: none;
+
+    &-icon {
+      width: 40px;
+      height: 40px;
+      background-color: $color-green;
+      border-radius: $border-radius-full;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    &-text {
+      font-size: $font-size-lg;
+      font-weight: $font-weight-bold;
+      color: $color-primary;
+
+      span {
+        color: $color-green;
+      }
+    }
+  }
+
+  // Navigation
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: $space-xl;
+
+    @media (max-width: 768px) {
+      gap: $space-md;
+    }
+
+    @media (max-width: 480px) {
+      display: none;
+    }
+  }
+
+  &__nav-link {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-primary;
+    padding: $space-sm $space-md;
+    border-radius: $border-radius-sm;
+    transition: color $transition-fast, background-color $transition-fast;
+
+    &:hover {
+      color: $color-green;
+      background-color: $color-bg-green;
+    }
+
+    &--pink:hover {
+      color: $color-pink;
+      background-color: $color-bg-pink;
+    }
+
+    &--blue:hover {
+      color: $color-blue;
+      background-color: $color-bg-blue;
+    }
+  }
+
+  // Mobile nav toggle (visual only, no JS needed for basic layout)
+  &__mobile-menu {
+    display: none;
+    font-size: $font-size-lg;
+    cursor: pointer;
+    color: $color-primary;
+
+    @media (max-width: 480px) {
+      display: flex;
+      align-items: center;
+    }
+  }
+}

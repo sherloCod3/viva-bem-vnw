@@ -1,0 +1,194 @@
+// =============================================
+// Footer
+// =============================================
+
+.footer {
+  background-color: $color-bg-dark;
+  color: $color-text-light;
+  padding: $space-3xl 0 $space-xl;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xxl;
+  }
+
+  // Top section: logo + columns
+  &__top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: $space-xxl;
+    flex-wrap: wrap;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: $space-xl;
+    }
+  }
+
+  // Logo area
+  &__brand {
+    flex: 1;
+    min-width: 200px;
+    max-width: 280px;
+
+    @media (max-width: 768px) {
+      max-width: 100%;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    margin-bottom: $space-md;
+
+    &-icon {
+      width: 36px;
+      height: 36px;
+      background-color: $color-green;
+      border-radius: $border-radius-full;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    &-text {
+      font-size: $font-size-md;
+      font-weight: $font-weight-bold;
+      color: $color-text-light;
+
+      span {
+        color: $color-green;
+      }
+    }
+  }
+
+  &__tagline {
+    font-size: $font-size-sm;
+    color: rgba($color-text-light, 0.65);
+    line-height: 1.6;
+    margin-bottom: $space-lg;
+  }
+
+  // Columns
+  &__columns {
+    display: flex;
+    gap: $space-xxl;
+    flex-wrap: wrap;
+
+    @media (max-width: 768px) {
+      gap: $space-xl;
+    }
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+    min-width: 160px;
+
+    @media (max-width: 480px) {
+      min-width: calc(50% - #{$space-md});
+    }
+  }
+
+  &__col-title {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-bold;
+    color: $color-text-light;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding-bottom: $space-sm;
+    border-bottom: 1px solid rgba($color-text-light, 0.15);
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    font-size: $font-size-sm;
+    color: rgba($color-text-light, 0.7);
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-green;
+    }
+
+    span:first-child {
+      font-size: 1rem;
+    }
+  }
+
+  // Emergency info box
+  &__emergency {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    background-color: rgba($color-green, 0.15);
+    border: 1px solid rgba($color-green, 0.3);
+    border-radius: $border-radius-md;
+    padding: $space-md $space-lg;
+
+    &-icon {
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
+
+    &-text {
+      display: flex;
+      flex-direction: column;
+      gap: $space-xs;
+    }
+
+    &-title {
+      font-size: $font-size-sm;
+      font-weight: $font-weight-bold;
+      color: $color-green;
+    }
+
+    &-desc {
+      font-size: $font-size-xs;
+      color: rgba($color-text-light, 0.65);
+    }
+  }
+
+  // Bottom bar
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: $space-lg;
+    border-top: 1px solid rgba($color-text-light, 0.1);
+    flex-wrap: wrap;
+    gap: $space-md;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  &__copyright {
+    font-size: $font-size-xs;
+    color: rgba($color-text-light, 0.5);
+  }
+
+  &__bottom-links {
+    display: flex;
+    align-items: center;
+    gap: $space-lg;
+  }
+
+  &__bottom-link {
+    font-size: $font-size-xs;
+    color: rgba($color-text-light, 0.5);
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-green;
+    }
+  }
+}

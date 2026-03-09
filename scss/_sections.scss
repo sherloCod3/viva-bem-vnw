@@ -1,0 +1,125 @@
+// =============================================
+// Sections — Content section styles
+// =============================================
+
+// ---- A Importância dos Exames de Rotina ----
+.routine {
+  background-color: $color-bg-light;
+
+  .section__header h2 {
+    color: $color-primary;
+  }
+
+  &__cards {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: $space-xl;
+    flex-wrap: wrap;
+  }
+}
+
+// ---- Prevenção Feminina ----
+.prevention-female {
+  background-color: $color-bg-pink;
+
+  .section__header {
+    h2 {
+      color: $color-pink;
+    }
+
+    p {
+      color: $color-text-pink;
+    }
+  }
+
+  &__header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-md;
+    margin-bottom: $space-md;
+
+    span {
+      font-size: 2.5rem;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: $space-lg;
+    flex-wrap: wrap;
+  }
+}
+
+// ---- Prevenção Masculina ----
+.prevention-male {
+  background-color: $color-bg-blue;
+
+  .section__header {
+    h2 {
+      color: $color-blue;
+    }
+
+    p {
+      color: $color-text-blue;
+    }
+  }
+
+  &__header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-md;
+    margin-bottom: $space-md;
+
+    span {
+      font-size: 2.5rem;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: $space-lg;
+    flex-wrap: wrap;
+  }
+}
+
+// ---- Alertas Importantes ----
+.alerts {
+  background-color: $color-bg-green;
+
+  .section__header {
+    h2 {
+      color: $color-green;
+    }
+
+    p {
+      color: $color-text-green;
+    }
+  }
+
+  &__header-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-md;
+    margin-bottom: $space-md;
+
+    span {
+      font-size: 2.5rem;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: $space-lg;
+    flex-wrap: wrap;
+  }
+}

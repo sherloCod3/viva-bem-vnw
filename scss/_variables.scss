@@ -1,0 +1,69 @@
+// =============================================
+// Variables — Viva Bem Design System
+// =============================================
+
+// Colors — Brand
+$color-primary:       #2D3E50;   // Dark navy (header, footer, titles)
+$color-pink:          #E91E8C;   // Feminine accent
+$color-blue:          #2196F3;   // Masculine accent
+$color-green:         #27AE60;   // Well-being / alerts
+
+// Colors — Backgrounds
+$color-bg-white:      #FFFFFF;
+$color-bg-light:      #F8FAFB;   // Subtle off-white
+$color-bg-pink:       #FFF0F6;   // Feminine section bg
+$color-bg-pink-card:  #FCE4EC;   // Feminine card bg
+$color-bg-blue:       #E3F2FD;   // Masculine section bg
+$color-bg-blue-card:  #BBDEFB;   // Masculine card bg
+$color-bg-green:      #E8F5E9;   // Alerts section bg
+$color-bg-green-card: #C8E6C9;   // Alert card bg
+$color-bg-dark:       #1A2B3C;   // Footer
+
+// Colors — Text
+$color-text-primary:  #1C2B3A;
+$color-text-muted:    #5C6F7B;
+$color-text-light:    #FFFFFF;
+$color-text-pink:     #C2185B;
+$color-text-blue:     #1565C0;
+$color-text-green:    #1B5E20;
+
+// Typography
+$font-primary:        'Montserrat', sans-serif;
+$font-size-xs:        0.75rem;    // 12px
+$font-size-sm:        0.875rem;   // 14px
+$font-size-base:      1rem;       // 16px
+$font-size-md:        1.125rem;   // 18px
+$font-size-lg:        1.5rem;     // 24px
+$font-size-xl:        2rem;       // 32px
+$font-size-xxl:       2.5rem;     // 40px
+
+$font-weight-regular: 400;
+$font-weight-medium:  500;
+$font-weight-semibold: 600;
+$font-weight-bold:    700;
+
+// Spacing
+$space-xs:  0.25rem;  // 4px
+$space-sm:  0.5rem;   // 8px
+$space-md:  1rem;     // 16px
+$space-lg:  1.5rem;   // 24px
+$space-xl:  2rem;     // 32px
+$space-xxl: 3rem;     // 48px
+$space-3xl: 4rem;     // 64px
+
+// Layout
+$max-width:          1200px;
+$header-height:      70px;
+$border-radius-sm:   6px;
+$border-radius-md:   12px;
+$border-radius-lg:   20px;
+$border-radius-full: 50%;
+
+// Shadows
+$shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-md:   0 4px 16px rgba(0, 0, 0, 0.12);
+$shadow-lg:   0 8px 32px rgba(0, 0, 0, 0.15);
+
+// Transitions
+$transition-fast:   0.2s ease;
+$transition-normal: 0.3s ease;

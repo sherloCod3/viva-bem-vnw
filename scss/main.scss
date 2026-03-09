@@ -1,0 +1,20 @@
+// =============================================
+// Main SCSS — imports all partials
+// =============================================
+
+// 1. Design tokens first
+@import 'variables';
+
+// 2. Base / Reset
+@import 'base';
+
+// 3. Components
+@import 'header';
+@import 'hero';
+@import 'cards';
+
+// 4. Sections
+@import 'sections';
+
+// 5. Footer
+@import 'footer';
